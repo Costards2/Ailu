@@ -1,7 +1,9 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(CharacterController))]
 public class Move : MonoBehaviour
@@ -68,6 +70,7 @@ public class Move : MonoBehaviour
         vertical += gravity * Time.deltaTime * Vector3.up;
 
         // Pula se estiver no chão
+        animator.SetBool("grounded", controller.isGrounded);
         if (controller.isGrounded)
         {
             vertical = Vector3.down;
@@ -81,34 +84,32 @@ public class Move : MonoBehaviour
         // Rotacao
         if (moveDir.magnitude > 0.1f)
         {
+            animator.SetBool("moving", true);
+
             Quaternion targetRotation = Quaternion.LookRotation(moveDir);
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, Time.deltaTime * 10f);
 
-            if (controller.isGrounded)
-            {
-                animator.Play("Run");
-            }
-            else
-            {
-
-            }
         }
-
-        else if (controller.velocity == Vector3.zero && controller.isGrounded)
+        else if (controller.velocity == Vector3.zero)
         {
-            animator.Play("Idle");
+            animator.SetBool("moving", false);
         }
 
         //Animator Jump
         if (controller.velocity.y > 0 && !controller.isGrounded)
         {
-            animator.Play("Idle");
+           // animator.SetBool("grounded", controller.isGrounded);
         }
         else if (controller.velocity.y < -20 && !controller.isGrounded)
         {
-            animator.Play("Idle");
+            //animator.SetBool("grounded", controller.isGrounded);
         }
             controller.Move((groundVelocity + vertical) * Time.deltaTime);
+
+        if (Input.GetButtonDown("Fire1"))
+        {
+            animator.SetTrigger("attack");
+        }
     }
 
     void CalculateGravity()
@@ -137,5 +138,10 @@ public class Move : MonoBehaviour
     private void OnValidate()
     {
         CalculateGravity();
+    }
+
+    public void Attack()
+    {
+        animator.Play("Attack");
     }
 }
