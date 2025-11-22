@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Shader material teste
+  m_Name: BlendShader teste
   m_Shader: {fileID: -6465566751694194690, guid: 5b155a17e8955c64d9ec44b49e4ce3f5, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
