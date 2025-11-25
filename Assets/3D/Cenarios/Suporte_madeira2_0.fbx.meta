@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: f39b68c4adcae124e86e0d3de45d59b7
+guid: c64e860b0e781874f91e54e28295fe49
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Acampamento
+    second: {fileID: 2100000, guid: f5ae9c8947523c74582b2a86b73f2bd5, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

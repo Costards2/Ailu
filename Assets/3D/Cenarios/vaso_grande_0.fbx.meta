@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: 41b3c500eb05b164d8317feb112b00ef
+guid: 5cd4a394ada5e334eaf2f94405449739
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vaso
+    second: {fileID: 2100000, guid: 0ed101808eec13c4d8a509fd0cb327b2, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
