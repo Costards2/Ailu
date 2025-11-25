@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: f702ce6ca3dc36641a98553db684c06d
+guid: 2a87378894bb98348a60fd83ee6d9430
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cerca
+    second: {fileID: 2100000, guid: d3d03342af5dcd34bb97b69430a3d707, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
