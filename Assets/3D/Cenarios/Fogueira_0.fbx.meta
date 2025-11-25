@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: c64e860b0e781874f91e54e28295fe49
+guid: 233f9326d6ebe114b8fd8fa77b34d094
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fogueira
+    second: {fileID: 2100000, guid: b996ef3ba8467c74580ed22c433e96d8, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
