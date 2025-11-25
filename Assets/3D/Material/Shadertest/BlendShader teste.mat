@@ -49,7 +49,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Blue_base:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 7752c61028ee029499df690f62458a5a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
@@ -73,11 +73,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Green_Normal:
-        m_Texture: {fileID: 2800000, guid: 1f402b10e39ca9141bce1e89a1c7752e, type: 3}
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Green_base:
-        m_Texture: {fileID: 2800000, guid: ec3685898a5466c40bdfdf3fe46bb271, type: 3}
+        m_Texture: {fileID: 2800000, guid: eab4cb621ed912643ae36bffb092e6b0, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -101,7 +101,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Red_base:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 10390940f3b52034c92514456c3c3095, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
@@ -142,7 +142,7 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _Green_Normal_Strength: 2.91
+    - _Green_Normal_Strength: 0
     - _LOD_Distance: 0
     - _Metallic: 0
     - _OcclusionStrength: 1

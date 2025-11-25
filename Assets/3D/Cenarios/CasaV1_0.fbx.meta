@@ -3,7 +3,12 @@ guid: 422910008c15bed4d8c5d1f8192c4211
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Casa
+    second: {fileID: 2100000, guid: 92c17e07306e06a4f9584ee89090e32f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
