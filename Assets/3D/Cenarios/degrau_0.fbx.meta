@@ -3,7 +3,12 @@ guid: 7340f8703860aee4ba5d777997291e81
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Escadas
+    second: {fileID: 2100000, guid: 2618274e0f52c6442b7c527c22d56ee0, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -1,9 +1,24 @@
 fileFormatVersion: 2
-guid: a11a748d5a7e66c41a0e3e0cb21a5e2c
+guid: 009fc1d53f635bf4eb57152206e6dc75
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cama_folhas1
+    second: {fileID: 2100000, guid: 1d7287fc878314e4080a277a87845ebd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cama_folhas2
+    second: {fileID: 2100000, guid: fa6b66f60574c1b4a8ae2bc4c17fe99a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cama_folhas3
+    second: {fileID: 2100000, guid: 0754b2eb9db0da64998f823923da2e91, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

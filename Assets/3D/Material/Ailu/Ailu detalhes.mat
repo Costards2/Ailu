@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Ailu_body
+  m_Name: Ailu detalhes
   m_Shader: {fileID: -6465566751694194690, guid: 5b155a17e8955c64d9ec44b49e4ce3f5, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -41,7 +41,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Blue_base:
-        m_Texture: {fileID: 2800000, guid: ba4909d4166b5f94c8a2e42354f03759, type: 3}
+        m_Texture: {fileID: 2800000, guid: d4480a9207ec01e44a52652b86c7f39e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
@@ -69,7 +69,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Green_base:
-        m_Texture: {fileID: 2800000, guid: 5afa433b8a617c44299112122137138c, type: 3}
+        m_Texture: {fileID: 2800000, guid: ba73cb831d9a5b243b4b24328b4bd1c0, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -93,7 +93,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Red_base:
-        m_Texture: {fileID: 2800000, guid: 355339b64c572be468cd31db8f4d675c, type: 3}
+        m_Texture: {fileID: 2800000, guid: ecd496d92c6349743a4e57f61acc5212, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
@@ -155,6 +155,9 @@ Material:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Blue_tile: {r: 1, g: 1, b: 0, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color_B: {r: 1, g: 1, b: 1, a: 1}
+    - _Color_G: {r: 1, g: 1, b: 1, a: 1}
+    - _Color_R: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Green_tile: {r: 1, g: 1, b: 0, a: 0}
     - _Red_tile: {r: 1, g: 1, b: 0, a: 0}
