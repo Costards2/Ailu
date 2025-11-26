@@ -1417,7 +1417,7 @@
     "m_Type": "UnityEditor.ShaderGraph.Vector4MaterialSlot",
     "m_ObjectId": "00a1de4361384d4193098c6ddd1e9dca",
     "m_Id": 0,
-    "m_DisplayName": "Color",
+    "m_DisplayName": "Color_R",
     "m_SlotType": 1,
     "m_Hidden": false,
     "m_ShaderOutputName": "Out",
