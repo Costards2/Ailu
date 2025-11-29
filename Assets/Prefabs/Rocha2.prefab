@@ -14,7 +14,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &5252317995254629348
 Transform:
@@ -41,12 +41,13 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5591226546321507096}
+  - component: {fileID: 4003283208535890101}
   m_Layer: 0
   m_Name: Rocha2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &5591226546321507096
 Transform:
@@ -65,6 +66,25 @@ Transform:
   - {fileID: 8459757850103979964}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!205 &4003283208535890101
+LODGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5582775126383498456}
+  serializedVersion: 2
+  m_LocalReferencePoint: {x: 0.0056084096, y: 0.35711887, z: 0.007264644}
+  m_Size: 0.71423787
+  m_FadeMode: 1
+  m_AnimateCrossFading: 0
+  m_LastLODIsBillboard: 0
+  m_LODs:
+  - screenRelativeHeight: 0.0052255616
+    fadeTransitionWidth: 0.01
+    renderers:
+    - renderer: {fileID: 7658995527223094116}
+  m_Enabled: 1
 --- !u!1 &8421570892040195981
 GameObject:
   m_ObjectHideFlags: 0
@@ -80,7 +100,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &8459757850103979964
 Transform:
@@ -171,11 +191,20 @@ PrefabInstance:
       propertyPath: m_Name
       value: rocha2_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bc0ea5f59514df14cb212b432faf0386, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bc0ea5f59514df14cb212b432faf0386, type: 3}
+--- !u!23 &7658995527223094116 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: bc0ea5f59514df14cb212b432faf0386, type: 3}
+  m_PrefabInstance: {fileID: 9046502927997515744}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8791337664288641035 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bc0ea5f59514df14cb212b432faf0386, type: 3}

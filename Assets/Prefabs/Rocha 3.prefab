@@ -9,12 +9,13 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5274038361060087336}
+  - component: {fileID: 2246293435784214031}
   m_Layer: 0
   m_Name: Rocha 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &5274038361060087336
 Transform:
@@ -33,6 +34,29 @@ Transform:
   - {fileID: 177882126222841734}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!205 &2246293435784214031
+LODGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994804681764512104}
+  serializedVersion: 2
+  m_LocalReferencePoint: {x: -0.06632471, y: 1.015704, z: -0.051248133}
+  m_Size: 3.9787874
+  m_FadeMode: 1
+  m_AnimateCrossFading: 0
+  m_LastLODIsBillboard: 0
+  m_LODs:
+  - screenRelativeHeight: 0.14662467
+    fadeTransitionWidth: 0
+    renderers:
+    - renderer: {fileID: 1720424593391486457}
+  - screenRelativeHeight: 0.013007514
+    fadeTransitionWidth: 0.05
+    renderers:
+    - renderer: {fileID: 2922763177468964906}
+  m_Enabled: 1
 --- !u!1 &3370340220178753859
 GameObject:
   m_ObjectHideFlags: 0
@@ -47,7 +71,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &804415327125895265
 Transform:
@@ -63,6 +87,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 552537379729964694}
+  - {fileID: 4090554080517081925}
   m_Father: {fileID: 5274038361060087336}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4665915174693266865
@@ -80,7 +105,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 22
   m_IsActive: 1
 --- !u!4 &177882126222841734
 Transform:
@@ -171,6 +196,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: rocha2_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d3dafe2fb8c458e4c976ac0d871c1f8b, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -180,4 +209,84 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d3dafe2fb8c458e4c976ac0d871c1f8b, type: 3}
   m_PrefabInstance: {fileID: 9491726281513341}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &1720424593391486457 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: d3dafe2fb8c458e4c976ac0d871c1f8b, type: 3}
+  m_PrefabInstance: {fileID: 9491726281513341}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4561627719477210286
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 804415327125895265}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 35d84717ad0f4f54b82823a62d06f11f, type: 2}
+    - target: {fileID: 919132149155446097, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_Name
+      value: rocha3_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 22
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+--- !u!23 &2922763177468964906 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+  m_PrefabInstance: {fileID: 4561627719477210286}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4090554080517081925 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 929015175bfeea547ae0922ccbd4a818, type: 3}
+  m_PrefabInstance: {fileID: 4561627719477210286}
   m_PrefabAsset: {fileID: 0}
