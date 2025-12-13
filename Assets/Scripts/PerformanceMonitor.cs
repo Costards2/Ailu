@@ -4,27 +4,27 @@ using Unity.Profiling;
 public class PerformanceMonitor : MonoBehaviour
 {
     ProfilerRecorder mainThread;
-    ProfilerRecorder renderThread;
+    //ProfilerRecorder renderThread;
     ProfilerRecorder drawCalls;
 
     float fps, dt;
     float gpuMS; // sempre mantém último valor
 
     public float warnCPU = 16.6f;
-    public float warnRender = 10f;
+    //public float warnRender = 10f;
     public float warnGPU = 10f;
 
     void OnEnable()
     {
         mainThread = ProfilerRecorder.StartNew(ProfilerCategory.Internal, "Main Thread");
-        renderThread = ProfilerRecorder.StartNew(ProfilerCategory.Render, "RenderThread");
+        // renderThread = ProfilerRecorder.StartNew(ProfilerCategory.Render, "RenderThread");
         drawCalls = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Draw Calls Count");
     }
 
     void OnDisable()
     {
         mainThread.Dispose();
-        renderThread.Dispose();
+        //renderThread.Dispose();
         drawCalls.Dispose();
     }
 
@@ -50,11 +50,11 @@ public class PerformanceMonitor : MonoBehaviour
         GUI.skin.label.fontSize = 24;
 
         float cpu = mainThread.LastValue / 1_000_000f;
-        float render = renderThread.LastValue / 1_000_000f;
+        //float render = renderThread.LastValue / 1_000_000f;
         long dc = drawCalls.LastValue;
 
         bool warning =
-            cpu > warnCPU || render > warnRender || gpuMS > warnGPU;
+            cpu > warnCPU || gpuMS > warnGPU;
 
         GUI.color = warning ? Color.red : Color.green;
 
